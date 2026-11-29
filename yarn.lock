@@ -3078,9 +3078,9 @@ __metadata:
     escape-html: "npm:1.0.3"
     eslint: "npm:9.39.5"
     eslint-import-resolver-typescript: "npm:4.4.5"
-    eslint-plugin-formatjs: "npm:8.1.4"
+    eslint-plugin-formatjs: "npm:8.3.0"
     eslint-plugin-import: "npm:2.32.0"
-    eslint-plugin-jsdoc: "npm:65.5.4"
+    eslint-plugin-jsdoc: "npm:65.5.6"
     eslint-plugin-jsx-a11y: "npm:6.10.2"
     eslint-plugin-promise: "npm:7.3.0"
     eslint-plugin-react: "npm:7.37.5"
@@ -7795,9 +7795,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-formatjs@npm:8.1.4":
-  version: 8.1.4
-  resolution: "eslint-plugin-formatjs@npm:8.1.4"
+"eslint-plugin-formatjs@npm:8.3.0":
+  version: 8.3.0
+  resolution: "eslint-plugin-formatjs@npm:8.3.0"
   dependencies:
     "@formatjs/icu-messageformat-parser": "npm:3.5.23"
     "@formatjs/ts-transformer": "npm:4.5.3"
@@ -7808,7 +7808,7 @@ __metadata:
     picomatch: "npm:2 || 3 || 4"
   peerDependencies:
     eslint: 9 || 10
-  checksum: 10c0/31ea8da0b3be32ad0063cb4c4b85f65ebfe4e64bff07ce5c23d32c36f975870c9010b7683905159e19230fcae439a0ee9d5508441f7d5b049148ab86b87b4e5f
+  checksum: 10c0/68322f14a0c08efe9e6e6bb742170923822459de3a3c434835e51bd40ff0cc46e9d5b19417b5287a37b481c9fc55837183389f10d8903c8158e827ee3fb8b80d
   languageName: node
   linkType: hard
 
@@ -7841,9 +7841,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:65.5.4":
-  version: 65.5.4
-  resolution: "eslint-plugin-jsdoc@npm:65.5.4"
+"eslint-plugin-jsdoc@npm:65.5.6":
+  version: 65.5.6
+  resolution: "eslint-plugin-jsdoc@npm:65.5.6"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
     "@es-joy/jsdoccomment": "npm:~1.2.1"
@@ -7867,7 +7867,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/b40e994a1dfc83b5a05c16cf01eb413ba6fce2eb52608ad0b7bdf574f9b9b79929500402abd485b78bd10c0101e472243d856be9fc58071819cde4b41ca3761d
+  checksum: 10c0/7ed8909f6bf540ad1c4ed7c92718797ccfc4ed12e13ffb7abcde280cf57016cfb48ddbe0146bdf3058878ab746a55ec3454f38b34f838a74354a8ba5eac0896b
   languageName: node
   linkType: hard
 
