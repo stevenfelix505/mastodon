@@ -2561,6 +2561,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@formatjs/bigdecimal@npm:0.2.12":
+  version: 0.2.12
+  resolution: "@formatjs/bigdecimal@npm:0.2.12"
+  checksum: 10c0/a081b546a81606d9047cbef8fd4d0a8b5d9286860c0289ff5b2544dabe0908f246cda69926e5d71ffe8162b6124b5d53085d08acecf68a338c39f384c42f6f31
+  languageName: node
+  linkType: hard
+
 "@formatjs/cli@npm:6.14.4":
   version: 6.14.4
   resolution: "@formatjs/cli@npm:6.14.4"
@@ -2671,13 +2678,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@formatjs/intl-pluralrules@npm:7.1.1":
-  version: 7.1.1
-  resolution: "@formatjs/intl-pluralrules@npm:7.1.1"
+"@formatjs/intl-localematcher@npm:0.10.3":
+  version: 0.10.3
+  resolution: "@formatjs/intl-localematcher@npm:0.10.3"
   dependencies:
-    "@formatjs/bigdecimal": "npm:0.2.11"
-    "@formatjs/intl-localematcher": "npm:0.10.2"
-  checksum: 10c0/4b0b1cb80b7c09e140e17547da84ea63148bf91f88adec8b8e95400644e91c545b14f44b315b2affeb7dadc8b0e830b84e93175c036647fcda19088787b0b1c5
+    "@formatjs/fast-memoize": "npm:3.1.8"
+  checksum: 10c0/93552c7884295c55642c1e8af579abb76adff70e6c7e7f9107426ac43c8a3808279da56bd4c6ee9b2328ebe382dfed5f964e583c47612289099215a8a177f05e
+  languageName: node
+  linkType: hard
+
+"@formatjs/intl-pluralrules@npm:7.1.2":
+  version: 7.1.2
+  resolution: "@formatjs/intl-pluralrules@npm:7.1.2"
+  dependencies:
+    "@formatjs/bigdecimal": "npm:0.2.12"
+    "@formatjs/intl-localematcher": "npm:0.10.3"
+  checksum: 10c0/af093107959f591c9d16209a2bf85cd2a4aacf38ae64276a49452297daa8c55cf22c9f548adc2c109a26f31a45640f2220556407b9efeda6435a8cc843a61e8e
   languageName: node
   linkType: hard
 
@@ -3014,7 +3030,7 @@ __metadata:
     "@floating-ui/react-dom": "npm:2.1.9"
     "@formatjs/cli": "npm:6.14.4"
     "@formatjs/intl-durationformat": "npm:^0.13.1"
-    "@formatjs/intl-pluralrules": "npm:7.1.1"
+    "@formatjs/intl-pluralrules": "npm:7.1.2"
     "@formatjs/unplugin": "npm:1.2.14"
     "@gamestdio/websocket": "npm:0.3.2"
     "@github/webauthn-json": "npm:2.1.1"
